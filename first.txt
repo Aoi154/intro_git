@@ -1,5 +1,6 @@
 gitの練習をします。
 基本的なワークフローを学べます。
 ・git add
-・git status
+・git commit
 ・git rm
+・git status
